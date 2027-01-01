@@ -25,7 +25,7 @@ jobs:
           go-version-file: go.mod
       - name: Install GTK 4 and WebKitGTK 6 headers (Wails, ui/shell)
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libgtk-4-dev libwebkitgtk-6.0-dev
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.6.2
           # The prebuilt binary is compiled with an older Go than go.mod
